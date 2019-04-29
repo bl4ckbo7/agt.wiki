@@ -12,8 +12,8 @@
       
       query                     query string to search
       -t, --topic               Search by topic
-      -s, --sort                Choose sort type to sort results. Allowed values are [stars, forks, updated]
-      -o, --order               Choose order type to order results. Allowed values are [asc, desc]
+      -s, --sort                Choose sort type to sort results. **Allowed values are [stars, forks, updated]**
+      -o, --order               Choose order type to order results. **Allowed values are [asc, desc]**
       -c, --clone               clone repository
       -r, --results             results list per page
       -p, --page                page number to read results from
@@ -21,14 +21,14 @@
    Show:
       Usage: ./agt show query [options]
 
-      query                     full name of the repository i.e: <owner>/<repository_name> e.g: bl4ckbo7/agt
+      query                     full name of the repository i.e: **<owner>/<repository_name>** e.g: **bl4ckbo7/agt**
       -r, --readme              render readme document on the terminal
       -c, --clone               clone this repository
 
    Clone:
       Usage: ./agt clone [-f FILE | -l REPOLIST[REPOLIST...]]
 
-      -f, --file                 path to text file to parse repositories.
+      -f, --file                 path to text file with list of repositories. (Write absolute path or relative path)
       -l, --list                 enter a list of full names of repositories.
 
    Optional arguments:
@@ -40,4 +40,5 @@
 
    
 </code></pre>
+
 
