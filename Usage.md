@@ -28,8 +28,8 @@
    Clone:
       Usage: ./agt clone [-f FILE | -l REPOLIST[REPOLIST...]]
 
-      -f, --file                 path to text file with list of repositories. (Write absolute path or relative path)
-      -l, --list                 enter a list of full names of repositories. Example: bl4ckbo7/agt bl4ckbo7/caesar-cipher subfinder/subfinder
+      -f, --file                 path to text file with list of repositories. (Enter absolute path or relative path)
+      -l, --list                 enter a list of full names of repositories. **Example: bl4ckbo7/agt bl4ckbo7/caesar-cipher subfinder/subfinder**
 
    Optional arguments:
       Usage: ./agt [options]
