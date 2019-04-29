@@ -1,5 +1,14 @@
-# Welcome to Agt WIKI!
+Welcome to Agt wiki.
 
-# THIS WIKI IS UNDER CONSTRUCTION.
+## Compatibility & Dependencies
+- [Python versions](https://github.com/bl4ckbo7/agt/wiki/Compatibility-&-Dependencies)
+- [Operating Systems](https://github.com/bl4ckbo7/agt/wiki/Compatibility-&-Dependencies)
+- [Dependencies](https://github.com/bl4ckbo7/agt/wiki/Compatibility-&-Dependencies)
 
-**Sorry, it's only few hours from now, these Wiki will be up and running!**
+## Guidelines
+- [Guidelines](https://github.com/bl4ckbo7/agt/wiki/Guidelines)
+
+## Usage
+- [Installation](https://github.com/bl4ckbo7/agt/wiki/Usage)
+- [Help](https://github.com/bl4ckbo7/agt/wiki/Usage)
+- [Defaults](https://github.com/bl4ckbo7/agt/wiki/Usage)
