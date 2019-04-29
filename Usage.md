@@ -1,3 +1,10 @@
+# Installation
+Before running agt, first install the required dependencies. [Agt Compatibility & Dependencies](https://github.com/bl4ckbo7/agt/wiki/Compatibility-&-Dependencies)
+
+```bash
+pip3 install -r requirements.txt
+```
+
 # Usage
 
 <pre><code>Usage: ./agt command [options]
@@ -41,4 +48,25 @@
    
 </code></pre>
 
+# How multi-cloning through file input works?
 
+This repository comes with sample text file (test.txt) to test multiple cloning feature through file input.
+
+```bash
+./agt clone -f test.txt
+```
+
+<img src="https://raw.githubusercontent.com/bl4ckbo7/agt/master/screenshots/agt_clone2.png" alt="Multi-Cloning">
+
+
+# Defaults<pre><code>
+       OUTPUT_DIR = '~/.agt/clones/'          the default directory where agt clones into.
+       TEMP_DIR = '~/.agt/temp/'              the default temp directory for agt.
+       RESULTS_PER_PAGE = '32'                the total results agt displays on terminal.
+       DEFAULT_PAGE_NUMBER = '1'              the page number agt pulls results from.
+       QUERY_TYPE = 'DEFAULT'                 normal, opposite to querying topic name | Choices: TOPIC, DEFAULT
+       SORT_FILTER = ''                       best match | Choices: stars, forks, updated
+       ORDER_FILTER = 'desc'                  filter results in descending order | Choices: asc, desc
+</code></pre>
+
+These configurations can be modified anytime by editing the ```core/conf.py``` file.
