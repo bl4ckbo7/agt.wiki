@@ -32,8 +32,8 @@
       -l, --list                 enter a list of full names of repositories.
 
    Optional arguments:
-
       Usage: ./agt [options]
+
       -h, --help                 shows help message and exit
       -v, --version              shows program's version and exit
        
