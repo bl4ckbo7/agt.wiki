@@ -21,7 +21,7 @@
    Show:
       Usage: ./agt show query [options]
 
-      query                     full name of the repository i.e: **<owner>/<repository_name>** e.g: **bl4ckbo7/agt**
+      query                     full name of the repository i.e: **owner/repository_name** e.g: **bl4ckbo7/agt**
       -r, --readme              render readme document on the terminal
       -c, --clone               clone this repository
 
