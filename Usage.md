@@ -5,6 +5,12 @@ Before running agt, first install the required dependencies. [Agt Compatibility 
 pip3 install -r requirements.txt
 ```
 
+Also, you are required to install ```python3-texttable``` dependency.
+
+```bash
+sudo apt install python3-texttable
+```
+
 # Usage
 
 <pre><code>Usage: ./agt command [options]
