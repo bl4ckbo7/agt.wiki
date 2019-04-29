@@ -1,12 +1,15 @@
 # Compatibility
 
-## Python versions
+***Python versions***
+
 Agt is fully compatible with Python versions 3.x only.
 
-## Operating Systems
+***Operating Systems***
+
 Agt has been tested and works well on Linux systems (Ubuntu, Debian) and Mac. You are encourage to feel free to report any errors you encounter.
 
-## Dependencies
+***Dependencies***
+
 - requests
 - GitPython
 - consolemd
