@@ -8,7 +8,7 @@ Agt is fully compatible with Python versions 3.x only.
 
 Agt has been tested and works well on Linux systems (Ubuntu, Debian) and Mac. You are encouraged to feel free to report any errors you encounter.
 
-***Dependencies***
+# Dependencies
 
 - requests
 - GitPython
