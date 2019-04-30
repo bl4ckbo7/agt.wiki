@@ -13,5 +13,6 @@ Agt has been tested and works well on Linux systems (Ubuntu, Debian) and Mac. Yo
 - requests
 - GitPython
 - consolemd
+- texttable
 
 Other libraries used by Agt are standard libraries that come pre-installed with Python.
